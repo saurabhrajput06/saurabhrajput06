@@ -50,13 +50,45 @@ Goal:
 ---
 ```
 
-<h3>🛠️ Tech Stack & Tools</h3>
+---
 
+## 🚀 Tech Stack
+
+### 👨‍💻 Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,nodejs,express,mongodb,tailwind,sass,git,github,postman,docker,kubernetes&theme=dark" />
-
+  <img src="[https://skillicons.dev/icons?i=cpp,java,js,ts,python](https://skillicons.dev/icons?i=cpp,java,js,ts,python)" />
 </p>
 
+---
+
+### 🎨 Frontend
+<p align="left">
+  <img src="[https://skillicons.dev/icons?i=react,redux,tailwind,html,css,scss](https://skillicons.dev/icons?i=react,redux,tailwind,html,css,scss)" />
+</p>
+
+---
+
+### ⚙️ Backend
+<p align="left">
+  <img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+  <img src="[https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)" />
+</p>
+
+---
+
+### 🗄️ Database
+<p align="left">
+  <img src="[https://skillicons.dev/icons?i=mongodb,mysql,redis](https://skillicons.dev/icons?i=mongodb,mysql,redis)" />
+</p>
+
+---
+
+### 🛠️ Tools
+<p align="left">
+  <img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,kubernetes](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,kubernetes)" />
+  <img src="[https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)" />
+</p>
 ---
 
 ### 🌟 Featured Project
