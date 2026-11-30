@@ -47,11 +47,7 @@ Interests:
 
 Goal:
   - Become a Software Development Engineer
----
 ```
-
----
-
 ---
 
 ## 🚀 Tech Stack
