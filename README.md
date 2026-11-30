@@ -95,9 +95,30 @@ Goal:
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ---
 
-### 🌟 Featured Project
-**[Collaborative-LLM-Evaluator](https://github.com/saurabhrajput06/Collaborative-LLM-Evaluator)**
-> A sophisticated multi-agent orchestration system where two AI agents solve problems simultaneously, and a third "Judge AI" evaluates the results for accuracy and logic.
+---
+
+## 🌟 Featured Projects
+
+| Project | Description | Tech |
+| :---: | :--- | :--- |
+| 🛍️ **[Vexto – E-Commerce Platform](https://github.com/saurabhrajput06/Vexto-A_Premium_Clothing_Store)** | Authentication, buyer & seller dashboards, multi-variant cart, Razorpay payments, and Docker setup | MERN Stack, Docker |
+| 🎵 **[MOODIFY-APP](https://github.com/saurabhrajput06/MOODIFY-APP)** | Facial expression-based music streaming platform with Redis caching and cloud media pipeline | MERN Stack, MediaPipe, Redis, Cloudinary |
+| ✅ **[TaskCast Dashboard](https://github.com/saurabhrajput06/Task-Cast_Dashboardd)** | Context-aware productivity hub integrating task management and goal tracking with live weather data | HTML5, CSS3, JavaScript (ES6+), Weather API |
+| 🤖 **[Collaborative LLM Evaluator](https://github.com/saurabhrajput06/Collaborative-LLM-Evaluator)** | Multi-agent AI orchestration system where two LLM agents solve problems simultaneously and a third "Judge AI" evaluates accuracy and logic | React, TypeScript, Node.js, LangGraph, Gemini API |
+| 🌱 **[EcoPulse AI](https://github.com/saurabhrajput06)** | Personal carbon footprint auditing and AI-powered optimization platform with interactive analytics | React, Tailwind CSS, Chart.js, Node.js, Gemini API |
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=saurabhrajput06&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170em" src="https://streak-stats.demolab.com?user=saurabhrajput06&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saurabhrajput06&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
