@@ -121,12 +121,58 @@ Goal:
 </p>
 
 ---
+---
 
-### 🔭 Currently Working On
-- 🛠️ Multi-AI-agents system and releted project.
+## 📈 Contribution Graph
 
-### 📫 Connect with me:
-[LinkedIn](https://www.linkedin.com/in/saurabh-rajput-704aba250/) | [Email](mailto:saurabhrajputcs9528@gmail.com)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saurabhrajput06&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 📊 Profile Summary
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saurabhrajput06&theme=tokyonight" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="mailto:saurabhrajputcs9528@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/saurabh-rajput-704aba250/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BHZ9B7lBJQKiaqjl6D6X55A%3D%3D">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/saurabhrajput06">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/saurabhrajput_06">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 💡 Current Focus
+
+* 🚀 Building scalable full-stack MERN & TypeScript applications
+* ☁️ Exploring System Design & Cloud Deployments (Docker & Kubernetes)
+* 🛡️ Strengthening Cybersecurity & Network Defense fundamentals
+* 🧠 Solving C++ DSA problems regularly
+
+---
+
+<p align="center">
+  ⭐ <b>Thanks for visiting my profile!</b><br><br>
+  If you like my work, consider giving a ⭐ to my repositories.
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=100&section=footer" width="100%" />
 
 ---
 "Coding is not just about syntax, it's about solving real-world problems."
